@@ -1,0 +1,13 @@
+# R Package Requirements
+# Install all packages with:
+# install.packages(c("tidyverse", "ggplot2", "caret", "xgboost", "ranger", "pROC", "corrplot", "car", "DMwR2"))
+
+tidyverse
+ggplot2
+caret
+xgboost
+ranger
+pROC
+corrplot
+car
+DMwR2
